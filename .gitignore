@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg
+*.egg-info/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Streamlit
+.streamlit/local/
+
+# Data
+# If your CSVs are generated or very large, you might want to ignore them.
+# For this project, they are source data, so they are typically tracked.
+# data/
+# *.csv
+
+# Logs
+*.log
